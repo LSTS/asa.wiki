@@ -1,1 +1,1 @@
-Idea
+[Idea](https://github.com/LSTS/ASA/wiki/Idea)
