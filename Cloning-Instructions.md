@@ -31,7 +31,7 @@ In eclipse:
 <br>
 File->Import...->Android/Existing Android Code Project Into Workspace->Browse...
 <br>
-find _YourAndroidSDKlocation_/sdk/extras/google/google_play_services/libproject/google-play-services_lib/
+find `YourAndroidSDKlocation/sdk/extras/google/google_play_services/libproject/google-play-services_lib/`
 <br>
 Select All->**mark Copy projects into workspace**->Finish
 <br>
