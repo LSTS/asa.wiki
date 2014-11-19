@@ -6,6 +6,7 @@ Things needed:
 * [Eclipse Android Plugin](http://developer.android.com/sdk/installing/installing-adt.html)
 * Android SDK Packages for the target Android SDK Version.
 * Google Play Services
+* Google Maps API Key
 
 #### Installing required Android SDK Packages
 [Open the Android SDK Manager](http://developer.android.com/tools/help/sdk-manager.html):
