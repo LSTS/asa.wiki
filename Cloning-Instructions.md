@@ -37,6 +37,25 @@ Select All->**mark Copy projects into workspace**->Finish
 <br>
 You should now see google-play-services_lib in your package explorer as a new project.
 
+#### GoogleMaps API Key
+You need to setup your own Google Maps API Key.
+<br>
+[How to setup account](https://developers.google.com/maps/documentation/android/start#get_an_android_certificate_and_the_google_maps_api_key)
+<br>
+The SHA-1 Fingerprint can be found in Eclipse:
+<br>
+Window->Preferences->Android/Build
+<br>
+The package is `pt.lsts.asa`
+<br>
+After you generate your Google Maps API Key, copy it and paste on 
+[res/values/strings.xml](https://github.com/LSTS/ASA/blob/master/res/values/strings.xml), 
+look for:
+<br>
+`<string name="gmapsApiKey">YourGoogleMapsAPIKeyHERE</string>`
+<br>
+
+
 ***
 
 ##### If problems presist do a clean of all projects:
