@@ -1,28 +1,27 @@
-In this page there is information about the java packages and their purpose.
-<br>
-### pt.lsts.asa
+###### In this page there is information about the java packages and their purpose.
+##### pt.lsts.asa
 Main package containing the extension of Android's [Application](http://developer.android.com/reference/android/app/Application.html) and initializations of [Singleton](http://en.wikipedia.org/wiki/Singleton_pattern) classes
-### pt.lsts.asa.activities.
+##### pt.lsts.asa.activities.
 All application's [Activities](http://developer.android.com/guide/components/activities.html)
-### pt.lsts.asa.fragments.
+##### pt.lsts.asa.fragments.
 All application's [Fragments](http://developer.android.com/guide/components/fragments.html)
-### pt.lsts.asa.comms
+##### pt.lsts.asa.comms
 All Communications related Classes.
-### pt.lsts.asa.feedback
+##### pt.lsts.asa.feedback
 Physical Android device feedback. i.e.: Vibration, Audio, Alerts, Notifications.
-### pt.lsts.asa.handlers
+##### pt.lsts.asa.handlers
 All application's handlers.
-### pt.lsts.asa.listenners
+##### pt.lsts.asa.listenners
 All application's listenners.
-### pt.lsts.asa.managers
+##### pt.lsts.asa.managers
 All application's managers.
-### pt.lsts.asa.pos
+##### pt.lsts.asa.pos
 Positioning related classes.
-### pt.lsts.asa.settings
+##### pt.lsts.asa.settings
 Settings, Options, Preferences, Profiles, All user customization related classes.
-### pt.lsts.asa.sys
+##### pt.lsts.asa.sys
 Different systems related classes.
-### pt.lsts.asa.ui
+##### pt.lsts.asa.ui
 UI related classes with possible subpackages.
-### pt.lsts.asa.util
+##### pt.lsts.asa.util
 Various utilities with possible subpackages.
