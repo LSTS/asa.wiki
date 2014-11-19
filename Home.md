@@ -4,10 +4,10 @@ In this page you will find information about this project.
 
 Usefull links:
 <br>
-[Concept](https://github.com/LSTS/ASA/wiki/Concept)
+[Idea and Motivation](https://github.com/LSTS/ASA/wiki/Idea-and-Motivation)
 <br>
 [Cloning Instructions](https://github.com/LSTS/ASA/wiki/Cloning-Instructions)
 <br>
-[Create a new issue](https://github.com/LSTS/ASA/issues/new)
+[Concept](https://github.com/LSTS/ASA/wiki/Concept)
 <br>
-[Java Packages information](https://github.com/LSTS/ASA/wiki/Java-Packages)
+[Java Packages](https://github.com/LSTS/ASA/wiki/Java-Packages)
