@@ -1,1 +1,1 @@
-[Idea](https://github.com/LSTS/ASA/wiki/Idea)
+[Idea and Motivation](https://github.com/LSTS/ASA/wiki/Idea)
