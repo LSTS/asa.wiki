@@ -21,7 +21,7 @@ loook for:
 <br>
 The targetSdkVersion will be used in the build process. That's the one you need to have.
 <br>
-Make sure to select the **whole foder** of the API Level Required.
+Make sure to select the **whole folder** of the API Level Required.
 <br>
 You also need the Google Play Services Lib which you will find under extras.
 
