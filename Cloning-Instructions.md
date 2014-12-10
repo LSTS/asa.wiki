@@ -50,6 +50,10 @@ The SHA-1 Fingerprint can be found in Eclipse:
 <br>
 Window->Preferences->Android/Build
 <br>
+Or with command:
+`keytool -list -v -keystore  ~/.android/debug.keystore` 
+if you haven't set a password, hit enter.
+<br>
 The package is `pt.lsts.asa`
 <br>
 After you generate your Google Maps API Key, copy it and paste on 
