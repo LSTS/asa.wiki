@@ -2,7 +2,8 @@ Welcome to the ASA (Aerial Supervisor for Android) wiki!
 
 In this page you will find information about this project.
 
-Usefull links:
+### Usefull links:
+[Releases](https://github.com/LSTS/asa/wiki/Releases)
 <br>
 [Idea and Motivation](https://github.com/LSTS/ASA/wiki/Idea-and-Motivation)
 <br>
