@@ -3,11 +3,16 @@
 In the Welcome screen choose:
 `Check out project from version control` and choose `Github`
 <br>
-When asked: `Would you like to create an Android Studio project for the sources...` say `yes` and keep pressing `next/ok/overwrite/finish` make sure the paths are all correct
+When asked: `You have checked out an Android Studio project file: /path/asa/settings.gradle would you like to open it? 
+`click yes`
+the 
+`click ok`
+project will open.
+<br>
 
 ***
 
-#### Import Google Play Services
+#### Import Google Play Services - Deprecated with gradle (v0.2.2)
 Go to `File->Project Structure` on `Project language level` choose `7.0`;
 <br>
 Still on `Project Structure` go to `Modules` click the `green plus sign on top`, choose `Import Module`, navigate to the Google Play services lib in: `YourAndroidSDKlocation/sdk/extras/google/google_play_services/libproject/google-play-services_lib/`
