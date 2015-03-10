@@ -3,7 +3,7 @@ Corrected HeartBeat Bug.
 <br>
 [Release Link](https://github.com/LSTS/asa/releases/tag/v0.2.1)
 <br>
-[Downloadable APK](https://github.com/LSTS/asa/releases/download/v0.2.1/ASA_v0.2.1.apk)
+[Downloadable APK](https://github.com/LSTS/asa/releases/download/v0.2.1/asa-v0.2.1.apk)
 
 ### v0.2
 Test version for field Tests
