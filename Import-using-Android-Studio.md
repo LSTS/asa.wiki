@@ -15,7 +15,8 @@ It may take a while to execute gradle task `:app:assembleDebug` for the first Ti
 <br>
 After first run, Android Studio may(or may not) ask you to `reload project`, if so `reload project` and `run` again.
 
-# If any problems persist after reloading, rebuild under `Build>RebuildProject` and invalidate caches under `File>Invalidate Caches / Restart>Invalidate and Restart`
+# 
+If any problems persist after reloading, rebuild under `Build>RebuildProject` and invalidate caches under `File>Invalidate Caches / Restart>Invalidate and Restart`
 ***
 
 #### Import Google Play Services - Deprecated with gradle (v0.2.2)
