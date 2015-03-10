@@ -3,9 +3,9 @@
 In the Welcome screen choose:
 `Check out project from version control` and choose `Github`
 <br>
-When asked: `You have checked out an Android Studio project file: /path/asa/settings.gradle would you like to open it? 
+When asked: `You have checked out an Android Studio project file: /path/asa/settings.gradle would you like to open it?`
 `click yes`
-the 
+then
 `click ok`
 project will open.
 <br>
