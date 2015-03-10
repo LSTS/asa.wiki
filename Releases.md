@@ -14,7 +14,7 @@ Auto: added markers for current plan waypoints and toast message when changing p
 <br>
 [Release Link](https://github.com/LSTS/asa/releases/tag/v0.2)
 <br>
-[Downloadable APK](https://github.com/LSTS/asa/releases/download/v0.2/ASA_v0.2.apk)
+[Downloadable APK](https://github.com/LSTS/asa/releases/download/v0.2/asa-v0.2.apk)
 
 ### v0.1
 Very first release for field testing.
