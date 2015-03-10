@@ -9,6 +9,7 @@ then
 `click ok`
 project will open.
 <br>
+click the `run button` or do an `assembleDebug gradle task`
 
 ***
 
